@@ -41,7 +41,7 @@ added or changed; `SKILL.md` says how many myths it carries and when their sourc
 
 ## Corrections and suggestions
 
-Open an issue, or email brent at productmyths.com.
+Open an issue, or email [brent@productmyths.com](mailto:brent@productmyths.com).
 
 ## Licence
 
