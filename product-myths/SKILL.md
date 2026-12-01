@@ -83,7 +83,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 - "Customers asked for X, so we're building X"
 - A roadmap taken straight from a feature-request vote or survey ranking
 - Validation by hypothetical questions: "would you use", "would you pay for"
-- "Users told us they'd pay" with no payment, pre-order or behaviour behind it
+- "Users told us they'd pay" with no payment, pre-order or behavior behind it
 
 **Page, with every source:** https://productmyths.com/myths/users-know-what-they-want/
 
@@ -107,7 +107,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 04. We just need more people to ship faster
 
-**What's true:** Extra hands speed up only work that splits cleanly; on coupled work every person, or agent, you add brings coordination cost that can cancel the gain.
+**What's true:** More people speed up only work that splits into independent pieces. Where the pieces depend on each other, every person or agent you add brings coordination cost that can cancel the gain.
 
 **What the evidence shows:**
 - Coordination grows faster than the team
@@ -141,7 +141,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 06. More features means more value
 
-**What's true:** Most features in a typical product go unused and extra capability can leave buyers less satisfied; parity matters where a missing item disqualifies you, and stops paying beyond that.
+**What's true:** Most features go unused, and extra capability can leave buyers less satisfied. Matching a competitor's features pays only where a missing one gets you ruled out.
 
 **What the evidence shows:**
 - Most features go unused
@@ -159,7 +159,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 07. If it works for big tech, it'll work for us
 
-**What's true:** A famous company's practice is its answer to its own problem at its own scale; copying the visible form without the conditions behind it rarely brings the result along.
+**What's true:** A famous company's practice solved its own problem at its own scale. Copy the visible form without those conditions and the results rarely follow.
 
 **What the evidence shows:**
 - You copy the winners' form, not what made it work
@@ -176,7 +176,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 08. You can ship it fast or you can ship it right
 
-**What's true:** Over time the fastest teams are also the most stable; speed comes from smaller scope, smaller changes and safer rollouts, while skipped quality comes back as rework that slows you down.
+**What's true:** Over time the fastest teams are also the most stable. Speed comes from smaller scope, smaller changes and safer rollouts, while skipped quality comes back as rework that slows you down.
 
 **What the evidence shows:**
 - Breaking things turned out to be slow
@@ -195,7 +195,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 09. Good process makes good products
 
-**What's true:** Process makes good work repeatable and known failures rarer, but it cannot supply the judgment about what to build; once a team is measured on following it, process starts to stand in for the result it was meant to serve.
+**What's true:** Process makes good work repeatable and known failures rarer, but it can't decide what to build. Once a team is judged on following it, the process starts to replace the result.
 
 **What the evidence shows:**
 - Process turns into a proxy for the result
@@ -252,7 +252,7 @@ Keep it short and specific. Do not rewrite the document unless asked.
 
 ### 12. If someone's already doing it, there's no room for you
 
-**What's true:** Competitors are usually evidence that a market exists, and startups die far more often of finding no market than of rivals; the fear is right about commodity markets and, in AI, about the model supplier who can ship your product itself.
+**What's true:** Competitors usually prove a market exists, and startups die far more often of finding no market than of rivals. The fear is right about commodity markets, and in AI about a model supplier that can ship your product itself.
 
 **What the evidence shows:**
 - Competitors mean the market is real
