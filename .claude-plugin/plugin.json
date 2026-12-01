@@ -1,0 +1,14 @@
+{
+  "name": "product-myths",
+  "displayName": "Product Myths",
+  "description": "Flags each line of a PRD, strategy doc, roadmap or pitch that rests on a belief the evidence doesn't support, with the page that says why.",
+  "author": {
+    "name": "Brent LaRue",
+    "url": "https://brentlarue.me"
+  },
+  "homepage": "https://productmyths.com/skill/",
+  "repository": "https://github.com/brentlarue/product-myths",
+  "license": "MIT",
+  "keywords": ["product management", "prd", "strategy", "evidence"],
+  "skills": ["./product-myths"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "product-myths",
+  "description": "Product Myths: check a PRD, strategy doc or plan against the evidence-backed myths at productmyths.com.",
+  "owner": {
+    "name": "Brent LaRue",
+    "url": "https://brentlarue.me"
+  },
+  "plugins": [
+    {
+      "name": "product-myths",
+      "source": "./",
+      "description": "Flags each line of a PRD, strategy doc, roadmap or pitch that rests on a belief the evidence doesn't support."
+    }
+  ]
+}

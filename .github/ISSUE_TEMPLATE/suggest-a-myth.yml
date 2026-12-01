@@ -1,0 +1,36 @@
+name: Suggest a myth
+description: A belief product teams act on that the evidence doesn't support.
+title: "Myth: "
+labels: ["myth suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A myth here is mostly wrong and partly right, and outside evidence shows it. "In my experience" isn't enough on its own.
+  - type: input
+    id: belief
+    attributes:
+      label: The belief, as people say it
+      description: Plain words, the way a founder or exec would put it.
+      placeholder: Users can tell you what they want
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where teams act on it
+      description: The roadmap, hire, launch, price or funding decision it drives.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Best evidence against it
+      description: A study, dataset or documented case, with a link.
+    validations:
+      required: true
+  - type: textarea
+    id: true-part
+    attributes:
+      label: What's true about it (optional)
+      description: Where the belief holds.

@@ -14,7 +14,10 @@ evidence and a link to the full page.
 
 ## Install
 
-**Claude Code**
+**Claude Code plugin**: in Claude Code, run `/plugin marketplace add brentlarue/product-myths`,
+then `/plugin install product-myths@product-myths`. The skill runs as `/product-myths:product-myths`.
+
+**Claude Code, without the plugin**
 
 ```sh
 mkdir -p ~/.claude/skills/product-myths && curl -fsSL https://productmyths.com/skill/SKILL.md -o ~/.claude/skills/product-myths/SKILL.md
@@ -33,6 +36,19 @@ repo into your agent's skills folder; its documentation says where.
 project or your custom instructions, or attach it to the chat with your document. Then ask it to
 check the document against product myths.
 
+## Example
+
+From a real run on Bill Gates's 1995 "Internet Tidal Wave" memo to Microsoft's executive staff
+(excerpt, word for word):
+
+> Leans on 1 of 12 myths.
+>
+> **⚠ 06. More features means more value**
+> "I want every product plan to try and go overboard on Internet features." (Next Steps)
+>
+> **Ask instead:** For each product group, which one or two missing Internet capabilities are
+> losing customers or deals to Netscape, Sun or Lotus today? Which features on the list are for show?
+
 ## The myths
 
 The current list, with the full evidence for each, is at
@@ -41,7 +57,9 @@ added or changed; `SKILL.md` says how many myths it carries and when their sourc
 
 ## Corrections and suggestions
 
-Open an issue, or email [brent@productmyths.com](mailto:brent@productmyths.com).
+[Report a correction](https://github.com/brentlarue/product-myths/issues/new?template=report-a-correction.yml),
+[suggest a myth](https://github.com/brentlarue/product-myths/issues/new?template=suggest-a-myth.yml),
+or email [brent@productmyths.com](mailto:brent@productmyths.com).
 
 ## Licence
 

@@ -1,0 +1,33 @@
+name: Report a correction
+description: Something on a myth page is wrong, out of date or badly sourced.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Myth page
+      description: The page's URL.
+      placeholder: https://productmyths.com/myths/...
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim
+      description: Quote the line you mean.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What's wrong
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link that shows it.
+    validations:
+      required: true
